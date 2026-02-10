@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Profile Page</title>
+
+  <style>
+    /* Global Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", sans-serif;
+      line-height: 1.6;
+      font-size: clamp(1rem, 1vw + 0.5rem, 1.2rem);
+      background: linear-gradient(to right, #fdfbfb, #ebedee);
+    }
+
+    /* Navbar & Footer */
+    .navbar, .footer {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .navbar p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    /* Layout */
+    .container {
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    /* Profile Picture */
+    .profile-pic {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #764ba2;
+      margin-bottom: 15px;
+    }
+
+    /* Responsive Layout */
+    @media (min-width: 768px) {
+      .container {
+        flex-direction: row;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .content {
+        flex: 3;
+      }
+
+      .sidebar {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <h1>✨ My Creative Profile</h1>
+    <p>Student • Web Learner • Future Developer</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Main Content -->
+    <section class="content">
+      <div class="card">
+        <h2>👋 About Me</h2>
+        <p>
+          Hello! I am a student learning web development.
+          I enjoy creating creative and responsive websites
+          using HTML and CSS.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🛠 Skills</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Responsive Web Design</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>🎯 Goals</h2>
+        <p>
+          My goal is to improve my web design skills and
+          build user-friendly websites in the future.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <img
+        src="https://scontent.fmnl25-7.fna.fbcdn.net/v/t39.30808-6/626766554_1356937559781238_1620264456730878756_n.jpg?stp=c20.0.1836.1836a_dst-jpg_s565x565_tt6&_nc_cat=102&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEyI5vmXesL2ItDOuTpOzJ8JJhhyp3F3LUkmGHKncXctZ3BD7BIPHOEMIRKYRoI07lKaCznYfJ4P-LLhEUFNNe6&_nc_ohc=Ln9qKsVBEg8Q7kNvwFQZxI3&_nc_oc=AdkvbxLR4YVy9WgYpOeSDarNOWK6m1Ujvgs7rlaxfrxW9Gc-q5jzZiji86gXXSgFxCA&_nc_zt=23&_nc_ht=scontent.fmnl25-7.fna&_nc_gid=35F2e9p_Jp1PKgJbOHnFKQ&oh=00_Afuq4DtJsR-Y-WgXsvK0XCsA8yN_HIJHwX2tj-eWMr0wJA&oe=69909CC8"
+        alt="Profile Picture"
+        class="profile-pic"
+      >
+
+      <h3>Jasmine N. Pahayahay</h3>
+      <p>BSIT Student</p>
+      <hr style="margin: 15px 0;">
+      <p><strong>Email:</strong> jasminepahayahay62@gmail.com</p>
+      <p><strong>School:</strong> UTP</p>
+      <p><strong>Year:</strong> 2nd Year</p>
+    </aside>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 | Creative Responsive Profile Page</p>
+  </footer>
+
+</body>
+</html>
